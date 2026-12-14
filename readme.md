@@ -1,3 +1,9 @@
+# PROJE HAKKINDA
+
+Kullanıcının IP adresinden konum ve ağ bilgilerini alan bir web uygulaması geliştirdim. Axios ile harici API servislerinden veri çekerek IP adresi, ülke, şehir, koordinatlar, saat dilimi ve internet servis sağlayıcısı gibi bilgileri dinamik olarak ekranda gösterdim.
+
+
+
 # Konum Bilgileri
 
 Üzerinde çalıştığınız bir web uygulamasına, kullanıcılarının lokasyonlarına özgü özellikler eklenmesi gündemde. Büyük özelliklere geçmeden önce, bir `Proof of Concept (PoC)`, bu özelliklere temel olabilecek küçük bir uygulama yapman ve çalışır hale getirmen istendi.
